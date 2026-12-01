@@ -6,4 +6,8 @@ module com.cramer.pokedex_vorlage {
 
     opens com.cramer.pokedex_vorlage to javafx.fxml;
     exports com.cramer.pokedex_vorlage;
+
+    opens com.cramer.pokedex_vorlage.view to javafx.fxml;
+    exports com.cramer.pokedex_vorlage.view;
+
 }
